@@ -1,0 +1,302 @@
+/* ================= GLOBAL STYLES ================= */
+/* 
+  Base reset and global styling for all HTML elements.
+  Sets consistent margins, padding, and box-sizing across the entire page.
+  Establishes default font family, line height, and color scheme.
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling - sets the foundation for typography and color scheme */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #1f2a2e;
+  background-color: #f9f9f9;
+}
+
+/* ================= HERO SECTION ================= */
+/* 
+  Hero section with full viewport height using flexbox.
+  Splits content and image into two equal columns.
+  Uses distinctive teal background color for brand identity.
+*/
+.hero {
+  display: flex;
+  min-height: 100vh;
+  background-color: #7faebb;
+}
+
+/* Hero content column - left side with text and CTA */
+.hero-content {
+  flex: 1;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Brand logo and name styling */
+.brand {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+/* Brand icon (water droplet emoji) spacing */
+.brand-icon {
+  margin-right: 0.5rem;
+}
+
+/* Main headline styling - large, bold, and eye-catching */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Hero section subheading and description text */
+.hero-text {
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+/* ================= STATS SECTION ================= */
+/* 
+  Impact statistics box with distinctive yellow background.
+  Displays key metrics showing scale of charity: water's impact.
+*/
+.stats {
+  background-color: #f5c400;
+  padding: 1.5rem;
+  border-radius: 8px;
+  width: fit-content;
+  margin-bottom: 2rem;
+}
+
+/* Individual stat item styling */
+.stat {
+  margin-bottom: 1rem;
+}
+
+/* Stat numbers - bold and prominent */
+.stat strong {
+  font-size: 1.3rem;
+  display: block;
+}
+
+/* ================= BUTTONS ================= */
+/* 
+  Flexible button styling with two variants.
+  Primary: dark blue for main actions.
+  Secondary: yellow for secondary/alternative actions.
+*/
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  width: fit-content;
+  transition: opacity 0.3s ease;
+}
+
+/* Primary button - dark blue background */
+.btn-primary {
+  background-color: #234e70;
+  color: white;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Secondary button - yellow background */
+.btn-secondary {
+  background-color: #f5c400;
+  color: #1f2a2e;
+}
+
+.btn-secondary:hover {
+  opacity: 0.9;
+}
+
+/* ================= HERO IMAGE ================= */
+/* 
+  Right side of hero section displaying full-height image.
+  Uses object-fit to maintain aspect ratio while filling space.
+*/
+.hero-image {
+  flex: 1;
+}
+
+/* Hero image styling - responsive and covers full container */
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ================= STORY SECTION ================= */
+/* 
+  Information section explaining the mission and impact.
+  White background provides contrast against page background.
+  Centered text layout for emphasis.
+*/
+.story {
+  padding: 4rem 2rem;
+  background-color: white;
+  text-align: center;
+}
+
+/* Story section headline */
+.story h2 {
+  margin-bottom: 1rem;
+}
+
+/* ================= GITHUB COMMENTS SECTION ================= */
+/* 
+  Community comments display area fetched from GitHub repository.
+  Showcases real-time discussions and feedback from the community.
+  Provides transparency and engagement with repository conversations.
+*/
+.github-comments {
+  padding: 4rem 2rem;
+  background-color: #f0f4f8;
+  text-align: center;
+}
+
+/* Comments container - constrains width for readability */
+.comments-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Comments section heading */
+.comments-container h2 {
+  margin-bottom: 0.5rem;
+  color: #1f2a2e;
+}
+
+/* Subtitle text for comments section */
+.comments-subtitle {
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+/* Loading state indicator - shown while fetching comments */
+.comments-loading {
+  padding: 2rem;
+  color: #666;
+  font-style: italic;
+}
+
+/* Comments list container - displays all fetched comments */
+.comments-list {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Individual comment item styling */
+.comment-item {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #7faebb;
+  text-align: left;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.comment-item:hover {
+  transform: translateX(4px);
+}
+
+/* Comment header with author and date */
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+/* Comment author name styling */
+.comment-author {
+  font-weight: bold;
+  color: #234e70;
+}
+
+/* Comment date/timestamp styling */
+.comment-date {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+/* Comment body text */
+.comment-body {
+  color: #1f2a2e;
+  line-height: 1.6;
+  margin: 0.5rem 0;
+}
+
+/* Comment issue/PR reference link */
+.comment-link {
+  font-size: 0.9rem;
+  color: #7faebb;
+  text-decoration: none;
+  margin-top: 0.5rem;
+}
+
+.comment-link:hover {
+  text-decoration: underline;
+}
+
+/* GitHub repository link styling */
+.github-link {
+  margin-top: 2rem;
+}
+
+.github-link a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ================= CTA SECTION ================= */
+/* 
+  Final call-to-action section with strong contrast.
+  Dark blue background with white text for maximum visibility.
+  Positioned strategically before footer.
+*/
+.cta {
+  padding: 3rem 2rem;
+  background-color: #234e70;
+  color: white;
+  text-align: center;
+}
+
+/* CTA paragraph spacing */
+.cta p {
+  margin: 1rem 0 2rem;
+}
+
+/* ================= FOOTER ================= */
+/* 
+  Page footer with copyright and navigation information.
+  Dark background with white text for contrast.
+  Smaller font size for secondary information.
+*/
+footer {
+  padding: 1rem;
+  text-align: center;
+  background-color: #1f2a2e;
+  color: white;
+  font-size: 0.9rem;
+}

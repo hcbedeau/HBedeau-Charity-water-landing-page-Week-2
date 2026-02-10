@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jerry Can Dream Bigger | charity: water</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER / HERO SECTION ================= -->
+  <!-- 
+    Hero section featuring the main value proposition with brand identity,
+    headline, subheading, impact statistics, and primary call-to-action.
+    Uses a two-column flex layout for content and image side-by-side.
+  -->
+  <header class="hero">
+    <div class="hero-content">
+
+      <!-- Logo / Brand -->
+      <!-- Displays the charity: water branding with icon and organization name -->
+      <div class="brand">
+        <span class="brand-icon">💧</span>
+        <span class="brand-name">charity: water</span>
+      </div>
+
+      <!-- Main Headline -->
+      <!-- Primary heading that communicates the core message to visitors -->
+      <h1>Jerry Can Dream Bigger<br />And You're Part of That Story</h1>
+
+      <!-- Subheading -->
+      <!-- Secondary text explaining the impact and value proposition -->
+      <p class="hero-text">
+        Your support powers clean water, real-time results,
+        and futures you can measure — every story,
+        every drop, every jerry can.
+      </p>
+
+      <!-- Impact Stats -->
+      <!-- Key metrics showcasing the scale and reach of charity: water's work -->
+      <section class="stats">
+        <div class="stat">
+          <strong>20,763,856</strong>
+          <span>people served</span>
+        </div>
+        <div class="stat">
+          <strong>197,000</strong>
+          <span>water projects in 29 countries</span>
+        </div>
+      </section>
+
+      <!-- Primary CTA Button -->
+      <!-- Main call-to-action encouraging user engagement and conversion -->
+      <a href="#" class="btn-primary">Take Action</a>
+
+    </div>
+
+    <!-- Hero Image Section -->
+    <!-- High-impact image showing real-world impact and community engagement -->
+    <div class="hero-image">
+      <img src="hero-image.jpg" alt="Community collecting clean water" />
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT SECTION ================= -->
+  <main>
+    <!-- Story Section -->
+    <!-- Educational content explaining the significance of jerry cans and water access -->
+    <section class="story">
+      <h2>Why Jerry Cans Matter</h2>
+      <p>
+        For millions of people, a jerry can represents access to clean,
+        safe water. Each project shortens the distance between communities
+        and the resources they need to thrive.
+      </p>
+    </section>
+
+    <!-- GitHub Comments Section -->
+    <!-- 
+      Displays community feedback and discussions from the GitHub repository.
+      Uses the GitHub API to fetch issues/discussions and render them dynamically.
+      This section shows real-time community engagement and shows transparency.
+    -->
+    <section class="github-comments">
+      <div class="comments-container">
+        <h2>Community Comments & Discussions</h2>
+        <p class="comments-subtitle">Join the conversation on our GitHub repository</p>
+        
+        <!-- Comments loading state -->
+        <div id="comments-loading" class="comments-loading">
+          <p>Loading community feedback...</p>
+        </div>
+        
+        <!-- Comments display area - populated by JavaScript -->
+        <div id="comments-list" class="comments-list"></div>
+        
+        <!-- Link to GitHub repository -->
+        <div class="github-link">
+          <a href="https://github.com/hcbedeau/HBedeau-Charity-water-landing-page-Week-2" target="_blank" class="btn-secondary">
+            View Full Discussion on GitHub →
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FINAL CTA SECTION ================= -->
+  <!-- 
+    Final call-to-action section to drive conversions.
+    Uses contrasting colors and positioned before footer for maximum impact.
+  -->
+  <section class="cta">
+    <h2>Be Part of the Change</h2>
+    <p>Your action today helps bring clean water to tomorrow.</p>
+    <a href="#" class="btn-secondary">Donate Now</a>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <!-- Copyright and site information footer -->
+  <footer>
+    <p>© 2026 charity: water. All rights reserved.</p>
+  </footer>
+
+  <!-- ================= GITHUB COMMENTS SCRIPT ================= -->
+  <!-- 
+    JavaScript module for fetching and displaying GitHub repository comments.
+    Uses the GitHub REST API to retrieve recent issues/pull request discussions.
+  -->
+  <script src="github-comments.js"></script>
+
+</body>
+</html>
