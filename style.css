@@ -27,7 +27,6 @@ body {
 .hero {
   display: flex;
   min-height: 100vh;
-  background-color: #77a8bb;
 }
 
 /* Hero content column - left side with text and CTA */
@@ -37,6 +36,8 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  background-color: #77a8bb;
+  align-items: flex-start;
 }
 
 /* Brand logo and name styling */
@@ -52,9 +53,18 @@ body {
   margin-right: 0.5rem;
 }
 
+/* Logo image styling - positioned at top left */
+.logo {
+  max-width: 150px;
+  height: auto;
+  margin-bottom: 2rem;
+}
+
 /* Main headline styling - large, bold, and eye-catching */
 h1 {
   font-size: 2.5rem;
+  font-weight: bold;
+  color: #fff7e1;
   margin-bottom: 1rem;
 }
 
@@ -126,21 +136,42 @@ h1 {
   opacity: 0.9;
 }
 
+/* Footer CTA button - blue with gold border */
+.btn-cta-footer {
+  display: inline-block;
+  padding: 1rem 2rem;
+  margin-top: 1rem;
+  background-color: #003366;
+  color: #fff7e1;
+  font-family: Proxima Nova;
+  font-weight: bold;
+  border: 2px solid #f2b903;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.btn-cta-footer:hover {
+  opacity: 0.9;
+}
+
 /* ================= HERO IMAGE ================= */
 /* 
   Right side of hero section displaying full-height image.
-  Uses object-fit to maintain aspect ratio while filling space.
+  Uses background-image to display the Tanzania water project photo.
 */
 .hero-image {
   flex: 1;
-  background: url("charity_water_Tanzania_TaraShupePhotography_0195.jpg") 
+  background-image: url("IMG/charity_water_Tanzania_TaraShupePhotography_0195.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
-/* Hero image styling - responsive and covers full container */
+/* Hero image styling - hides the img tag since we're using background-image */
 .hero-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  display: none;
 }
 
 /* ================= STORY SECTION ================= */
